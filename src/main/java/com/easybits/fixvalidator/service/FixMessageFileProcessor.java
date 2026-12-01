@@ -1,10 +1,10 @@
-package com.example.fixvalidator.service;
+package com.easybits.fixvalidator.service;
 
-import com.example.fixvalidator.model.ExtractedFixTags;
-import com.example.fixvalidator.model.OrderSide;
-import com.example.fixvalidator.parser.FixMessageParser;
-import com.example.fixvalidator.parser.FixMessageParser.ParsedFixMessage;
-import com.example.fixvalidator.validator.FixMessageValidator;
+import com.easybits.fixvalidator.model.ExtractedFixTags;
+import com.easybits.fixvalidator.model.OrderSide;
+import com.easybits.fixvalidator.parser.FixMessageParser;
+import com.easybits.fixvalidator.parser.FixMessageParser.ParsedFixMessage;
+import com.easybits.fixvalidator.validator.FixMessageValidator;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
 

@@ -1,4 +1,4 @@
-package com.example.fixvalidator.model;
+package com.easybits.fixvalidator.model;
 
 import lombok.Builder;
 import lombok.Value;

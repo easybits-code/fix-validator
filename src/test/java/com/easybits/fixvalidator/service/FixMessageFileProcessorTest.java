@@ -1,7 +1,7 @@
-package com.example.fixvalidator.service;
+package com.easybits.fixvalidator.service;
 
-import com.example.fixvalidator.model.ExtractedFixTags;
-import com.example.fixvalidator.service.FixMessageFileProcessor.ProcessedFixMessage;
+import com.easybits.fixvalidator.model.ExtractedFixTags;
+import com.easybits.fixvalidator.service.FixMessageFileProcessor.ProcessedFixMessage;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;

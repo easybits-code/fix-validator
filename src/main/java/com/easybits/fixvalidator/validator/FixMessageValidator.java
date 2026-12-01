@@ -1,12 +1,12 @@
-package com.example.fixvalidator.validator;
+package com.easybits.fixvalidator.validator;
 
-import com.example.fixvalidator.exception.FixValidationException;
-import com.example.fixvalidator.model.FixOrderData;
-import com.example.fixvalidator.model.OrderSide;
-import com.example.fixvalidator.model.ValidationResult;
-import com.example.fixvalidator.parser.FixMessageParser;
-import com.example.fixvalidator.parser.FixMessageParser.ParsedFixMessage;
-import com.example.fixvalidator.util.FixChecksumUtil;
+import com.easybits.fixvalidator.exception.FixValidationException;
+import com.easybits.fixvalidator.model.FixOrderData;
+import com.easybits.fixvalidator.model.OrderSide;
+import com.easybits.fixvalidator.model.ValidationResult;
+import com.easybits.fixvalidator.parser.FixMessageParser;
+import com.easybits.fixvalidator.parser.FixMessageParser.ParsedFixMessage;
+import com.easybits.fixvalidator.util.FixChecksumUtil;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 

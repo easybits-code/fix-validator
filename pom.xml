@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.example</groupId>
+    <groupId>com.easybits</groupId>
     <artifactId>fix-message-validator</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -105,6 +105,13 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
+                    <includes>
+                        <include>**/Test*.java</include>
+                        <include>**/*Test.java</include>
+                        <include>**/*Tests.java</include>
+                        <include>**/*TestCase.java</include>
+                        <include>**/CucumberTestRunner.java</include>
+                    </includes>
                     <properties>
                         <configurationParameters>
                             cucumber.junit-platform.naming-strategy=long
@@ -117,7 +124,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
-                    <mainClass>com.example.fixvalidator.FixMessageApp</mainClass>
+                    <mainClass>com.easybits.fixvalidator.FixMessageApp</mainClass>
                 </configuration>
             </plugin>
         </plugins>

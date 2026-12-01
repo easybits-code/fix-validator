@@ -1,10 +1,10 @@
-package com.example.fixvalidator.cucumber;
+package com.easybits.fixvalidator.cucumber;
 
-import com.example.fixvalidator.cucumber.RandomFixMessageGenerator.GeneratedFixCase;
-import com.example.fixvalidator.model.FixOrderData;
-import com.example.fixvalidator.model.OrderSide;
-import com.example.fixvalidator.model.ValidationResult;
-import com.example.fixvalidator.validator.FixMessageValidator;
+import com.easybits.fixvalidator.cucumber.RandomFixMessageGenerator.GeneratedFixCase;
+import com.easybits.fixvalidator.model.FixOrderData;
+import com.easybits.fixvalidator.model.OrderSide;
+import com.easybits.fixvalidator.model.ValidationResult;
+import com.easybits.fixvalidator.validator.FixMessageValidator;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;

@@ -1,4 +1,4 @@
-package com.example.fixvalidator.util;
+package com.easybits.fixvalidator.util;
 
 import lombok.experimental.UtilityClass;
 

@@ -1,4 +1,4 @@
-package com.example.fixvalidator.exception;
+package com.easybits.fixvalidator.exception;
 
 import lombok.Getter;
 

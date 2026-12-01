@@ -1,8 +1,8 @@
-package com.example.fixvalidator;
+package com.easybits.fixvalidator;
 
-import com.example.fixvalidator.model.ExtractedFixTags;
-import com.example.fixvalidator.service.FixMessageFileProcessor;
-import com.example.fixvalidator.service.FixMessageFileProcessor.ProcessedFixMessage;
+import com.easybits.fixvalidator.model.ExtractedFixTags;
+import com.easybits.fixvalidator.service.FixMessageFileProcessor;
+import com.easybits.fixvalidator.service.FixMessageFileProcessor.ProcessedFixMessage;
 
 import java.io.IOException;
 import java.nio.file.Path;

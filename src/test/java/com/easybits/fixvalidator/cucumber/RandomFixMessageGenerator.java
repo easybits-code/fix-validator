@@ -1,8 +1,8 @@
-package com.example.fixvalidator.cucumber;
+package com.easybits.fixvalidator.cucumber;
 
-import com.example.fixvalidator.model.FixOrderData;
-import com.example.fixvalidator.model.OrderSide;
-import com.example.fixvalidator.util.FixChecksumUtil;
+import com.easybits.fixvalidator.model.FixOrderData;
+import com.easybits.fixvalidator.model.OrderSide;
+import com.easybits.fixvalidator.util.FixChecksumUtil;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

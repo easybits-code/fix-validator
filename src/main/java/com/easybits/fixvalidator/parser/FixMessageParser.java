@@ -1,6 +1,6 @@
-package com.example.fixvalidator.parser;
+package com.easybits.fixvalidator.parser;
 
-import com.example.fixvalidator.util.FixChecksumUtil;
+import com.easybits.fixvalidator.util.FixChecksumUtil;
 import lombok.extern.slf4j.Slf4j;
 
 import java.util.ArrayList;
